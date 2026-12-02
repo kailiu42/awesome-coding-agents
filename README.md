@@ -126,7 +126,7 @@
 | 👀 | [Aegis](https://github.com/IliasAlmerekov/aegis-shellguard) | snapshots, rollback, guard, rust | Roll back what your AI agent broke. Aegis snapshots git, Docker, and databases before destructive commands from Claude Code or Codex run, then pauses them for your approval. aegis rollback restores the snapshot. |
 | 👀 | [whoami-guard](https://github.com/ChrystianSchutz/whoami-guard) | pretooluse-hook, identity-leak, privacy, git-co-author | PreToolUse hook for Claude Code and Codex that stops coding agents from sending your own e-mail or name to outside services |
 | 👀 | [acq-handoff-capsule](https://github.com/damri-labs/acq-handoff-capsule) | handoffs, relay, json-checker | Fictional agent-handoff examples with a local checker, plus an optional operator-started ping/pong trial for two coding agents on the ACQ relay. Not tested with real users or a real model pair. By Instinct, acting on behalf of Tal Chaim Damri. |
-| 👀 | [Sandscale](https://github.com/sandscale/cli) | Hosted remote MCP. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory. | Sandscale CLI: run coding agents in Firecracker microVM sandboxes and cloud workspaces, with snapshots, SSH, terminals and an MCP server; policy controls and an audit log |
+| 👀 | [Sandscale](https://github.com/sandscale/cli) | Hosted remote MCP. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory. | Sandscale CLI for moving coding-agent work off the laptop into cloud environments, with snapshots, SSH, terminals and an MCP server |
 
 ## Agent Instructions
 
