@@ -33,6 +33,7 @@
 | 👀 | [whycodes](https://github.com/whycorporation/whycodes) | rust, tui, byo-provider, local-models | A fast, provider-independent coding agent for the terminal, written in Rust. |
 | 👀 | [Revo](https://github.com/shyringo/revo) | continuous-life, durable-memory, terminal, mit | A terminal AI agent that starts working without a prompt and keeps one durable memory across restarts. Node.js TUI harness, MIT, any OpenAI-compatible key. |
 | 👀 | [Mercury CLI](https://github.com/Whq02/MercuryCLI) | dap-debugger, tree-sitter, lsp, mcp, local-models | Open-source terminal coding agent that sets breakpoints, reads live values and rewrites code by syntax tree in 57 languages. Runs on cloud or local models. |
+| 👀 | [CodeNeter](https://codeneter.com) | desktop, cli, vscode, plan-review | AI coding agent that ships your ideas. Desktop app for macOS and Windows, with a CLI and VS Code extension; plans, builds and reviews code from a brief. Free plan. |
 
 ## CLI Agent Helpers
 
