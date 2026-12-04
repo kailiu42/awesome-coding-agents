@@ -128,6 +128,7 @@
 | 👀 | [whoami-guard](https://github.com/ChrystianSchutz/whoami-guard) | pretooluse-hook, identity-leak, privacy, git-co-author | PreToolUse hook for Claude Code and Codex that stops coding agents from sending your own e-mail or name to outside services |
 | 👀 | [acq-handoff-capsule](https://github.com/damri-labs/acq-handoff-capsule) | handoffs, relay, json-checker | Fictional agent-handoff examples with a local checker, plus an optional operator-started ping/pong trial for two coding agents on the ACQ relay. Not tested with real users or a real model pair. By Instinct, acting on behalf of Tal Chaim Damri. |
 | 👀 | [Bello](https://github.com/Makson179/Bello) | supervisor, reviewer, model-mixing, parallel-subagents, log-distiller | 3x more usage on your coding agent, same quality. Have an multi-agent setup in mind? Bello already supports it. Mix models, run agents in parallel, have them check each other’s work, and reduce unnecessary model calls and noisy tool output. Turn on only what you need. |
+| 👀 | [Molt Code](https://github.com/moltcode/moltcode) | desktop, shared-threads, own-computers, headless-runner, commercial | Molt Code: tag Claude Code, Codex and other coding agents in threads; they run on your own computers. macOS and Linux desktop, headless runner, iPhone and iPad. |
 
 ## Agent Instructions
 
