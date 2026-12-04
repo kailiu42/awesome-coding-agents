@@ -130,6 +130,7 @@
 | 👀 | [acq-handoff-capsule](https://github.com/damri-labs/acq-handoff-capsule) | handoffs, relay, json-checker | Fictional agent-handoff examples with a local checker, plus an optional operator-started ping/pong trial for two coding agents on the ACQ relay. Not tested with real users or a real model pair. By Instinct, acting on behalf of Tal Chaim Damri. |
 | 👀 | [Bello](https://github.com/Makson179/Bello) | supervisor, reviewer, model-mixing, parallel-subagents, log-distiller | 3x more usage on your coding agent, same quality. Have an multi-agent setup in mind? Bello already supports it. Mix models, run agents in parallel, have them check each other’s work, and reduce unnecessary model calls and noisy tool output. Turn on only what you need. |
 | 👀 | [Muxflow](https://github.com/gal064/muxflow) | tmux, remote-ssh, desktop, android, notifications | Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git. |
+| 👀 | [Kombinat](https://github.com/Danilqa/kombinat) | cron, webhooks, routines-in-git, self-hosted, dashboard | 🏭 Run background AI agents on a schedule or webhook, from markdown files in your repo. On any machine and the subscription you already pay for. |
 
 ## Agent Instructions
 
