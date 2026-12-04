@@ -131,6 +131,7 @@
 | 👀 | [Bello](https://github.com/Makson179/Bello) | supervisor, reviewer, model-mixing, parallel-subagents, log-distiller | 3x more usage on your coding agent, same quality. Have an multi-agent setup in mind? Bello already supports it. Mix models, run agents in parallel, have them check each other’s work, and reduce unnecessary model calls and noisy tool output. Turn on only what you need. |
 | 👀 | [Muxflow](https://github.com/gal064/muxflow) | tmux, remote-ssh, desktop, android, notifications | Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git. |
 | 👀 | [Kombinat](https://github.com/Danilqa/kombinat) | cron, webhooks, routines-in-git, self-hosted, dashboard | 🏭 Run background AI agents on a schedule or webhook, from markdown files in your repo. On any machine and the subscription you already pay for. |
+| 👀 | [Molt Code](https://github.com/moltcode/moltcode) | desktop, shared-threads, own-computers, headless-runner, commercial | Molt Code: tag Claude Code, Codex and other coding agents in threads; they run on your own computers. macOS and Linux desktop, headless runner, iPhone and iPad. |
 
 ## Agent Instructions
 
