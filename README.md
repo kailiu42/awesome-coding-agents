@@ -39,6 +39,7 @@
 
 | Status | Tool | Tags | Description |
 |---|---|---|---|
+| 👀 | [TUICommander](https://github.com/sstraus/tuicommander) | git-worktrees, multi-agent, agent-status, mobile | The IDE that understands AI agents. Run parallel agents on isolated branches with full observability. Diffs, PRs, CI, usage dashboards — one workspace, zero context loss. |
 | 👀 | [Conduit Bridge](https://github.com/CommsConnectgmbh/conduit-bridge) | remote-control, mobile, local-history, multi-agent | Conduit bridge: runs on your computer and connects the Conduit apps to Claude Code, Codex, Gemini and Ollama, end-to-end encrypted, with local speech. |
 | 👀 | [AgentCompass](https://github.com/akiiwa-games/AgentCompass) | model-routing, quota-windows, subagents, spawn-gate | Deterministic multi-agent task router & subscription quota scheduler for Claude Code, Codex, Gemini CLI (Antigravity), Grok, and Paseo. Routes sub-agents by model DNA, ability floor, and 5h/7d rate-limit windows with a PreToolUse spawn gate. |
 | 👀 | [MultiCC](https://github.com/lsjwzh/MultiCC) | git-worktrees, mobile, handoff, orchestration | Multi Claude Code & Codex Controller |
