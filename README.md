@@ -131,6 +131,7 @@
 | 👀 | [Bello](https://github.com/Makson179/Bello) | supervisor, reviewer, model-mixing, parallel-subagents, log-distiller | 3x more usage on your coding agent, same quality. Have an multi-agent setup in mind? Bello already supports it. Mix models, run agents in parallel, have them check each other’s work, and reduce unnecessary model calls and noisy tool output. Turn on only what you need. |
 | 👀 | [Muxflow](https://github.com/gal064/muxflow) | tmux, remote-ssh, desktop, android, notifications | Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git. |
 | 👀 | [Kombinat](https://github.com/Danilqa/kombinat) | cron, webhooks, routines-in-git, self-hosted, dashboard | 🏭 Run background AI agents on a schedule or webhook, from markdown files in your repo. On any machine and the subscription you already pay for. |
+| 👀 | [Alcuin](https://github.com/yungSNAT/Alcuin) | code-review, chatgpt, mcp, rust | Lets your coding agents use ChatGPT as a code reviewer via a Rust CLI or MCP server, keeping each answer as a durable session. |
 
 ## Agent Instructions
 
@@ -149,6 +150,8 @@
 | 👀 | [obey](https://github.com/B0yko/obey) | agents-md, rule-checks, probes, hooks | Find out which rules in your AGENTS.md your coding agent actually follows |
 | 👀 | [Context Drift](https://github.com/theluckystrike/context-drift) | agents-md, claude-md, linter, vscode, cli | Find stale commands, paths, package managers and versions in AGENTS.md, CLAUDE.md, Cursor and Copilot instruction files. VS Code extension + CLI. |
 | 👀 | [norma](https://github.com/jcarlosrodicio/norma) | verification-gate, git-hooks, skills, posix-sh | One task loop, one verification gate, one skill library for every coding agent - enforced by git. POSIX sh, no dependencies. |
+| 👀 | [Puritanical](https://github.com/yungSNAT/Puritanical) | skill, yagni, minimal-diffs, verification | No accretions. The smallest correct change, verified. |
+| 👀 | [Laconic](https://github.com/yungSNAT/Laconic) | prose-linter, writing-skill, australian-english | An Australian English prose linter and writing skill for AI agents. |
 
 ## Knowledge & Context
 
@@ -160,6 +163,7 @@
 | 👀 | [Bhawna Skills](https://github.com/saketvishal/bhawna-skills) | decision-memory, architecture-guardrails, invariants, cli, local-first | Decision memory and architecture guardrails for AI coding agents. |
 | 👀 | [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) | memory, encrypted, mcp, rust | iCloud for agents. An encrypted, permissioned knowledge layer for humans and agents. |
 | 👀 | [Archcore](https://github.com/archcore-ai/archcore) | context-engineering, spec-driven, mcp, git-native | Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git. |
+| 👀 | [GrievousGreps](https://github.com/yungSNAT/GrievousGreps) | code-graph, callers, mcp, tree-sitter | A code graph for coding agents, with caller recall measured on public repositories. |
 
 ## Token Savers
 
@@ -186,6 +190,7 @@
 
 ---
 | 👀 | [NextReset](https://nextreset.ai/) | codex, reset-history, incidents, local-timer | Independent Codex reset-history tracker with official incident sources and a browser-local personal timer; historical observations do not guarantee future reset timing |
+| 👀 | [BigSister](https://github.com/yungSNAT/BigSister) | token-usage, transcripts, local, rust | Find where your coding agent's tokens go, from its own transcripts. |
 
 
 ## Local commands
