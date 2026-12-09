@@ -43,7 +43,7 @@
 |---|---|---|---|
 | 👀 | [TUICommander](https://github.com/sstraus/tuicommander) | git-worktrees, multi-agent, agent-status, mobile | The IDE that understands AI agents. Run parallel agents on isolated branches with full observability. Diffs, PRs, CI, usage dashboards — one workspace, zero context loss. |
 | 👀 | [Conduit Bridge](https://github.com/CommsConnectgmbh/conduit-bridge) | remote-control, mobile, local-history, multi-agent | Conduit bridge: runs on your computer and connects the Conduit apps to Claude Code, Codex, Gemini and Ollama, end-to-end encrypted, with local speech. |
-| 👀 | [AgentCompass](https://github.com/akiiwa-games/AgentCompass) | model-routing, quota-windows, subagents, spawn-gate | Deterministic multi-agent task router & subscription quota scheduler for Claude Code, Codex, Gemini CLI (Antigravity), Grok, and Paseo. Routes sub-agents by model DNA, ability floor, and 5h/7d rate-limit windows with a PreToolUse spawn gate. |
+| 👀 | [AgentCompass](https://github.com/akiiwa-games/AgentCompass-Router) | model-routing, quota-windows, subagents, spawn-gate | Deterministic multi-agent task router & subscription quota scheduler for Claude Code, Codex, Gemini CLI (Antigravity), Grok, and Paseo. Routes sub-agents by model DNA, ability floor, and 5h/7d rate-limit windows with a PreToolUse spawn gate. |
 | 👀 | [MultiCC](https://github.com/lsjwzh/MultiCC) | git-worktrees, mobile, handoff, orchestration | Multi Claude Code & Codex Controller |
 | 🔥 | [sandboxed-agents](https://github.com/kailiu42/sandboxed-agents) | bwrap, sandbox, profiles | Unified bwrap sandbox wrapper for multiple coding agents — oh-my-pi, Claude Code, Codex — with per-agent profiles and layered config |
 | 👀 | [codex-profiles](https://github.com/Ducksss/codex-profiles) | codex, profiles, account-switching | Codex CLI/Desktop profile switcher that launches Codex with isolated CODEX_HOME directories for separate auth, config, sessions, plugins, and logs |
@@ -52,8 +52,8 @@
 | 👀 | [codex-fixes](https://github.com/zhuhaow/codex-fixes) | codex, fixes, issue-registry | Checks your local Codex install for known issues and runs the matching community-maintained fix scripts |
 | 👀 | [codex-plan-ledger](https://github.com/miniLV/codex-plan-ledger) | codex, plan-mode, decisions, drift-check | Decision ledger for Codex /plan: Codex's own questions and answers, open decisions and plan defaults become a reviewable, diffable decisions.json in your repo, plus a scope drift check after coding. |
 | 👀 | [Ariadne Loop](https://github.com/zhangzeyu99-web/ariadne-loop) | loop-engineering, verification, agent-packets | Local-first CLI and templates for turning rough coding-agent context into verifiable loop specs, agent packets, verifier gates, stop rules, rollback rules, and JSON reports |
-| 👀 | [py_ralph_frame](https://github.com/rxdt/py_ralph_frame) | loop-engineering, verification, agent-loops | A lightweight spec-driven loop harness for Claude Code, Codex, and Gemini CLI. Fresh-context runs, specs, commits, and gates to get you and your agents productive immediately. |
-| 👀 | [forkd](https://github.com/deeplethe/forkd) | microvm, fan-out, snapshots | MicroVM sandbox runtime for AI agent fan-out — fork 100 microVMs in ~100ms, BRANCH a live VM in ~150ms, KVM-isolated snapshot CoW |
+| 👀 | [py_ralph_frame](https://github.com/rxdt/loopgate_harness) | loop-engineering, verification, agent-loops | A lightweight spec-driven loop harness for Claude Code, Codex, and Gemini CLI. Fresh-context runs, specs, commits, and gates to get you and your agents productive immediately. |
+| 👀 | [forkd](https://github.com/deeplethe/sandstorm) | microvm, fan-out, snapshots | MicroVM sandbox runtime for AI agent fan-out — fork 100 microVMs in ~100ms, BRANCH a live VM in ~150ms, KVM-isolated snapshot CoW |
 | 👀 | [wisp](https://github.com/M0xoo/wisp) | background, git-worktrees, mobile, multi-harness | Run Claude Code, Codex and other coding agents in parallel, in the background, and read a one-screen report instead of the transcript. |
 | 👀 | [Agent Teams](https://github.com/777genius/agent-teams-ai) | desktop, orchestration, kanban, review | You're the boss, agents are your team. They handle tasks on their own, message each other, and review each other's work. You just watch the kanban board and give high-level commands. Codex/Claude/OpenCode(200+ models, 75+ LLM providers, free models no auth). Build your AI company with multiple teams. |
 | 👀 | [Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS) | agent-os, orchestration, local-first, multi-model | Agent OS: keep specialist agents in a hub, spin up a temporary orchestrator per task. Local-first, works with any model. |
@@ -61,16 +61,13 @@
 | 👀 | [deja-vu](https://github.com/vshulcz/deja-vu) | memory, session-search, mcp, handoff, local-first | Shared local memory, session history search, cross-agent handoff, and uncommitted code recovery across 43 coding agents — Claude Code, Codex, Cursor, OpenCode, Gemini CLI, OpenClaw & more (CLI & MCP). One Go binary, zero LLM calls. |
 | 👀 | [Oh My Hermes](https://github.com/rlaope/oh-my-hermes) | hermes, skills, workflows | Workflow skill pack for Hermes Agent that adds research, planning, coding handoff, review, QA, documentation, and long-running loop workflows |
 | 👀 | [pi-custom-packages](https://github.com/Blue-B/pi-custom-packages) | pi, extension-pack, wsl, screenshot, session-guards | Ten extensions for the pi coding agent: session guards, image context control, and Windows/WSL screen capture, cursor, and recording. |
-| 👀 | [Agent Island](https://github.com/tristan666666/agent-island) | macos, windows, status, local-first | Open-source status companion for Claude Code, Codex, Antigravity, Grok and Cursor with live session state, your-turn alerts, and locally computed usage and cost |
 | 👀 | [termagitchi](https://github.com/TevvvB/termagitchi) | status-line, worktrees, gacha, git-hygiene | A creature for every git worktree, living in your coding agent's status line. Deterministic species, rarity bands, and one view across every live session. |
 | 👀 | [agent-watch](https://github.com/soul-sol/agent-watch) | monitoring, stall-detection, preflight, posix-sh | Monitor Claude Code and Codex CLI agents for running, completed, failed, or stalled jobs. |
 | 👀 | [Superagent](https://github.com/pungme/superagent-desktop) | macos, browser, ios-simulator, phone-relay | Desktop app giving Claude Code and Codex a real browser to drive, an iOS Simulator to install and screenshot apps in, and a phone companion app for remote monitoring |
-| 👀 | [RDLeader](https://github.com/happysnaker/RDLeader) | agent-ops, control-plane, approvals, qa-evidence | Local-first control plane for supervising AI R&D workers — task ownership, runtime dispatch, result collection, approval gates, public-safe demo reset, and QA evidence |
 | 👀 | [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) | trusted-lan, delegation, json, local-first | Turn any local agent or automation into a team-callable capability. |
 | 👀 | [Kapitsa](https://github.com/nace-ai/kapitsa) | local-models, apple-silicon, openai-compatible, anthropic-compatible | Blazing fast Apple Silicon inference engine optimized for Qwen & Nemotron. OpenAI + Anthropic API compatible. Built by folks from nace.ai |
 | 👀 | [breaking-coding-chaos](https://github.com/bo-cao/breaking-coding-chaos) | control-plane, skills, human-in-the-loop | Human-in-the-loop dual-loop skill suite for coding agents: throughline progress on disk, plan-spar alignment, then minimal clean-cut implement |
 | 👀 | [Agent-Ready Repo Auditor](https://github.com/wrightops-ai/agent-ready-repo-auditor) | repository-audit, agent-readiness, github-actions | Free GitHub Action that scores public repositories for Codex, Claude Code, Copilot, and Cursor readiness—without cloning or executing code. |
-| 👀 | [Better Agent](https://github.com/ofekron/better-agent) | orchestration, dashboard, approvals, multi-provider | Local web workspace for coding agents — Claude, Codex, Gemini, and more in one inspectable, LAN-ready hub. |
 | 👀 | [Claudexor](https://github.com/razzant/claudexor) | control-plane, multi-harness, best-of-n, review | Local-first control plane for AI coding harnesses (Codex, Claude Code, Cursor, OpenCode): best-of-N runs, multi-model review, evidence-driven delivery |
 | 👀 | [fractal](https://github.com/plasma-ai/fractal) | orchestration, recursive-delegation, git-worktrees, tui | Hierarchical agent loops with recursive self-organization. |
 | 👀 | [aGiTrack](https://github.com/core-aix/agitrack) | git, commits, token-accounting, dashboard | Terminal wrapper for Claude Code, Codex, and OpenCode that commits each agent turn to git, recording the prompt, model, and that turn's input/output/cache token counts in the commit message, with a local dashboard over the resulting history |
@@ -102,14 +99,12 @@
 | 👀 | [subagent-tuner](https://github.com/Kruhlikau/subagent-tuner) | claude-code, subagents, model-selection, effort | Claude Code mod: picks the model and reasoning effort of every subagent |
 | 👀 | [harness-scope](https://github.com/shimo4228/harness-scope) | claude-code, profiles, per-repo, skills | A Claude Code mod that turns your global skills, agents, rules and tools on or off per repo with named profiles. In my writing repo, it hid 94 of the 101 skills with one line. |
 | 👀 | [SpaceApp](https://github.com/oll4com/spaceapp) | self-hosted, web-ui, multi-agent, docker | Self-hosted web workspace that runs OpenCode, Codex, Claude Code, Gemini CLI and other coding CLIs side by side in persistent rooms, with MCP servers and managed browser panes |
-| 👀 | [CurlShot MCP](https://github.com/SergiuPogor/curlshot-mcp) | mcp, screenshot, pdf, hosted | Hosted MCP server for CurlShot: let AI agents take screenshots of any web page (PNG, JPEG, WebP, PDF, video). Setup for Claude, Cursor, VS Code. |
 | 👀 | [Sqwakie](https://github.com/alexcarney460-hue/walkie) | multi-agent, peer-to-peer, kanban, mcp, source-available | A walkie-talkie for your team's AI agents: Mission Control, project boards with Data Rooms, seats, peer-to-peer Walkie Direct, pooled local LLMs. FSL-1.1-ALv2. |
 | 👀 | [Alchemist Coder](https://github.com/Alekla0126/alchemist-coder) | desktop, acp, subagents, local-models | Free, open-source desktop app for Claude Code and Codex: follow every agent and subagent live, run your own agent organization and automate routines. Also searches your Gemini CLI and Grok history. macOS, Windows, Linux. |
 | 👀 | [acpantenna](https://github.com/fboldo/acpantenna) | acp, remote-access, e2e, qr | An ngrok for your coding agent. Use Claude Code, Codex or any ACP agent from your phone, end-to-end encrypted. |
 | 👀 | [autoharness](https://github.com/D-Shey/autoharness) | harness, skills, critic, mcp-gateway | Engineering discipline for coding agents: prepare before building, check against the original, let an independent critic judge the result. |
 | 👀 | [Campfire SMS](https://github.com/campfiresms/campfire-mcp) | mcp, sms, notifications, hosted | Hosted two-way SMS bridge: your coding agent texts you, you reply by SMS. Install via campfiresms.com. |
 | 👀 | [deed-page-skill](https://github.com/f-o-x11/deed-page-skill) | skill, publish, static-hosting, mcp, no-account | Agent skill: publish files to a permanent deed.page URL with one curl request. No account. |
-| 👀 | [Flisk](https://github.com/flisk-sh/flisk) | scaffolding, docker-compose, tilt, local-dev, traefik | Generate and run your whole tech stack without the setup pain: one command from an empty folder to a running stack |
 | 👀 | [Quorus](https://github.com/Quorus-dev/Quorus) | multi-agent, rooms, cross-review, git-worktrees, mcp | Quorus AI: multi-agent rooms for Claude Code, Codex and opencode. Agents fix in their own git worktrees, review each other and push to your repo. MCP + CLI, MIT. |
 | 👀 | [Open Walnut](https://github.com/EvanZhang008/open-walnut) | web-ui, self-hosted, remote-ssh, mobile, session-diff | Claude Code on your laptop and remote dev boxes, in one web page. Sessions keep running when SSH drops (no tmux), each session's changes get their own diff, plus tasks, notes, and memory. Self-hosted. |
 | 👀 | [Orbi](https://github.com/orbi-build/orbi) | github-issues, background, review-gate, self-hosted | Open-source (AGPL-3.0), self-hostable lights-out software factory for the agent era: label a GitHub Issue, get an independently reviewed, merged PR and a tagged release. |
@@ -154,7 +149,6 @@
 | 👀 | [contribpolicy](https://github.com/pujitha24/contribpolicy) | agents-md, contribution-policy, pr-lint, deterministic | Find a repository's rules for AI-assisted contributions (CONTRIBUTING, AGENTS.md, linked AI policies, org-level policies) and lint a PR against them. |
 | 👀 | [akc-cycle](https://github.com/shimo4228/akc-cycle) | claude-code, plugin, skills-audit, rules-upkeep | Keeps the rules and skills in a Claude Code setup from piling up and going stale: a Claude Code plugin of audit and upkeep skills plus an optional always-loaded rules file, the installable form of the Agent Knowledge Cycle (AKC). |
 | 👀 | [obey](https://github.com/B0yko/obey) | agents-md, rule-checks, probes, hooks | Find out which rules in your AGENTS.md your coding agent actually follows |
-| 👀 | [Context Drift](https://github.com/theluckystrike/context-drift) | agents-md, claude-md, linter, vscode, cli | Find stale commands, paths, package managers and versions in AGENTS.md, CLAUDE.md, Cursor and Copilot instruction files. VS Code extension + CLI. |
 | 👀 | [norma](https://github.com/jcarlosrodicio/norma) | verification-gate, git-hooks, skills, posix-sh | One task loop, one verification gate, one skill library for every coding agent - enforced by git. POSIX sh, no dependencies. |
 
 ## Knowledge & Context
@@ -175,9 +169,7 @@
 | 🧪 | [rtk](https://github.com/rtk-ai/rtk) | token-saving, proxy, rust | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands — single Rust binary, zero dependencies |
 | 🧪 | [ponytail](https://github.com/DietrichGebert/ponytail) | token-saving, agent-skills, minimalism | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
 | 👀 | [agent-scripts](https://github.com/ejboy/agent-scripts) | token-saving, build-output, local-first | Token-efficient, local-first CLI tools for coding agents - compact Maven, npm/Node, and Go test output plus reusable development helpers. |
-| 👀 | [ctxtrim](https://github.com/AgentPostmortem/Ctxtrim) | context, token-saving, cli | Trim what bloats your AI coding context — find the files ballooning your Claude Code / Cursor / Codex token cost and write ignore files to cut it. Zero-dep. npx ctxtrim |
 | 👀 | [lean-agent-tools](https://github.com/SirGrokkius/lean-agent-tools) | token-saving, log-compaction, stdlib-only, cli | Stdlib-only tools that cut AI agent token and compute use |
-| 👀 | [Clogmeter](https://github.com/clogmeter/clogmeter) | token-weight, agents-md, cursor-rules, duplicates | See what's clogging your AI agent: token weight, duplicates and conflicts in AGENTS.md, CLAUDE.md and Cursor rules |
 
 ## Subscription Management
 
@@ -193,8 +185,6 @@
 | 👀 | [lake-meter](https://github.com/getlake/lake-meter) | cost-cap, run-budget, claude-code, hooks, mcp | The cost layer of Lake: per-step model picks and a run cap that stops and asks. Now part of Lake: getlake.dev |
 
 ---
-| 👀 | [NextReset](https://nextreset.ai/) | codex, reset-history, incidents, local-timer | Independent Codex reset-history tracker with official incident sources and a browser-local personal timer; historical observations do not guarantee future reset timing |
-
 
 ## Local commands
 
