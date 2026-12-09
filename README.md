@@ -125,6 +125,7 @@
 | 👀 | [Molt Code](https://github.com/moltcode/moltcode) | desktop, shared-threads, own-computers, headless-runner, commercial | Molt Code: tag Claude Code, Codex and other coding agents in threads; they run on your own computers. macOS and Linux desktop, headless runner, iPhone and iPad. |
 | 👀 | [Taskdesk](https://github.com/taskdeskdev/taskdesk) | background, self-hosted, multi-harness, mobile, inbox | Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps. |
 | 👀 | [Mobile SSH](https://github.com/mobile-ssh/mobile-ssh.github.io) | remote-ssh, mobile, tmux, sftp, agent-chat | Mobile SSH for Android and iOS: SSH, SFTP, VNC and session managers. Android adds coding-agent Chat, optional voice, prompt schedules and cloud VPN setup. |
+| 👀 | [OneTag](https://github.com/fengyiqicoder/onetag) | telegram, discord, slack, chat-bridge, self-hosted | Connect your AI session to any chat. @mention a bot in Telegram, Discord or Slack and your running Claude Code session answers. |
 
 ## Agent Instructions
 
