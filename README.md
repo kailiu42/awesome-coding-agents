@@ -137,6 +137,7 @@
 | 👀 | [Kombinat](https://github.com/Danilqa/kombinat) | cron, webhooks, routines-in-git, self-hosted, dashboard | 🏭 Run background AI agents on a schedule or webhook, from markdown files in your repo. On any machine and the subscription you already pay for. |
 | 👀 | [Molt Code](https://github.com/moltcode/moltcode) | desktop, shared-threads, own-computers, headless-runner, commercial | Molt Code: tag Claude Code, Codex and other coding agents in threads; they run on your own computers. macOS and Linux desktop, headless runner, iPhone and iPad. |
 | 👀 | [Taskdesk](https://github.com/taskdeskdev/taskdesk) | background, self-hosted, multi-harness, mobile, inbox | Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps. |
+| 👀 | [Mobile SSH](https://github.com/mobile-ssh/mobile-ssh.github.io) | remote-ssh, mobile, tmux, sftp, agent-chat | Mobile SSH for Android and iOS: SSH, SFTP, VNC and session managers. Android adds coding-agent Chat, optional voice, prompt schedules and cloud VPN setup. |
 
 ## Agent Instructions
 
