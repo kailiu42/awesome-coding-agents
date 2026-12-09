@@ -35,6 +35,7 @@
 | 👀 | [Mercury CLI](https://github.com/Whq02/MercuryCLI) | dap-debugger, tree-sitter, lsp, mcp, local-models | Open-source terminal coding agent that sets breakpoints, reads live values and rewrites code by syntax tree in 57 languages. Runs on cloud or local models. |
 | 👀 | [Vesper](https://github.com/Kernel-Hunter/vesper) | desktop-app, undo, diff-review, mcp, ollama | All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama. |
 | 👀 | [Reformed Agent](https://github.com/yungSNAT/reformed-agent) | rust, hermes, single-binary, chat-platforms | Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js. |
+| 👀 | [Open Max](https://github.com/Max17190/open-max) | rust, tui, prompt-caching, self-extensible | Rust coding agent harness for the terminal. Minimal, extremely fast, token-efficient and self-extensible. Works with any model. |
 
 ## CLI Agent Helpers
 
