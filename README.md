@@ -35,6 +35,7 @@
 | 👀 | [Mercury CLI](https://github.com/Whq02/MercuryCLI) | dap-debugger, tree-sitter, lsp, mcp, local-models | Open-source terminal coding agent that sets breakpoints, reads live values and rewrites code by syntax tree in 57 languages. Runs on cloud or local models. |
 | 👀 | [Vesper](https://github.com/Kernel-Hunter/vesper) | desktop-app, undo, diff-review, mcp, ollama | All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama. |
 | 👀 | [Reformed Agent](https://github.com/yungSNAT/reformed-agent) | rust, hermes, single-binary, chat-platforms | Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js. |
+| 👀 | [Open Max](https://github.com/Max17190/open-max) | rust, tui, prompt-caching, self-extensible | Rust coding agent harness for the terminal. Minimal, extremely fast, token-efficient and self-extensible. Works with any model. |
 
 ## CLI Agent Helpers
 
@@ -135,6 +136,7 @@
 | 👀 | [Muxflow](https://github.com/gal064/muxflow) | tmux, remote-ssh, desktop, android, notifications | Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git. |
 | 👀 | [Kombinat](https://github.com/Danilqa/kombinat) | cron, webhooks, routines-in-git, self-hosted, dashboard | 🏭 Run background AI agents on a schedule or webhook, from markdown files in your repo. On any machine and the subscription you already pay for. |
 | 👀 | [Molt Code](https://github.com/moltcode/moltcode) | desktop, shared-threads, own-computers, headless-runner, commercial | Molt Code: tag Claude Code, Codex and other coding agents in threads; they run on your own computers. macOS and Linux desktop, headless runner, iPhone and iPad. |
+| 👀 | [Taskdesk](https://github.com/taskdeskdev/taskdesk) | background, self-hosted, multi-harness, mobile, inbox | Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps. |
 | 👀 | [Mobile SSH](https://github.com/mobile-ssh/mobile-ssh.github.io) | remote-ssh, mobile, tmux, sftp, agent-chat | Mobile SSH for Android and iOS: SSH, SFTP, VNC and session managers. Android adds coding-agent Chat, optional voice, prompt schedules and cloud VPN setup. |
 
 ## Agent Instructions
