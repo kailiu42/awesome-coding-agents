@@ -66,6 +66,14 @@ test('rejects unlinked tool names', () => {
   assert.throws(() => parseCatalog(validReadme.replace('[Alpha](https://github.com/example/alpha)', 'Alpha')), /Markdown link/);
 });
 
+test('rejects orphaned table rows after a divider or blank line', () => {
+  const afterDivider = `${validReadme}\n---\n| 👀 | [Stray](https://github.com/example/stray) | tag | Stray desc |\n`;
+  assert.throws(() => parseCatalog(afterDivider), /Orphaned table row/);
+
+  const afterBlankLine = `${validReadme}\n| 👀 | [Detached](https://github.com/example/detached) | tag | Detached desc |\n`;
+  assert.throws(() => parseCatalog(afterBlankLine), /Orphaned table row/);
+});
+
 test('metric fetch failure renders N/A but keeps the tool', async () => {
   const tools = parseCatalog(validReadme);
   const enriched = await enrichTools(tools, {
