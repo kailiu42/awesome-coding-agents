@@ -36,35 +36,61 @@ export function parseCatalog(markdown) {
   const lines = markdown.split(/\r?\n/);
   const tools = [];
   let category = null;
-  let inCatalogTable = false;
+  let tableMode = 'none';
+  let inCodeFence = false;
 
   for (let index = 0; index < lines.length; index += 1) {
     const line = lines[index].trim();
 
+    if (/^```/.test(line)) {
+      inCodeFence = !inCodeFence;
+      tableMode = 'none';
+      continue;
+    }
+    if (inCodeFence) continue;
+
     const heading = /^##\s+(.+?)\s*$/.exec(line);
     if (heading) {
       category = heading[1];
-      inCatalogTable = false;
+      tableMode = 'none';
       continue;
     }
 
     if (!line.startsWith('|')) {
-      if (line) inCatalogTable = false;
+      tableMode = 'none';
       continue;
     }
 
     const cells = splitTableRow(line);
-    if (cells.every((cell) => /^-+$/.test(cell))) continue;
-
-    if (sameCells(cells, HEADER)) {
-      if (!category) {
-        throw new Error(`Catalog table before category at line ${index + 1}`);
+    if (isSeparatorRow(cells)) {
+      if (tableMode === 'none') {
+        throw new Error(`Orphaned table separator at line ${index + 1}`);
       }
-      inCatalogTable = true;
       continue;
     }
 
-    if (!inCatalogTable) continue;
+    if (tableMode === 'none') {
+      if (sameCells(cells, HEADER)) {
+        if (!category) {
+          throw new Error(`Catalog table before category at line ${index + 1}`);
+        }
+        tableMode = 'catalog';
+        continue;
+      }
+
+      const nextLine = (lines[index + 1] ?? '').trim();
+      if (nextLine.startsWith('|')) {
+        const nextCells = splitTableRow(nextLine);
+        if (nextCells.length === cells.length && isSeparatorRow(nextCells)) {
+          tableMode = 'other';
+          continue;
+        }
+      }
+
+      throw new Error(`Orphaned table row outside a table at line ${index + 1}`);
+    }
+
+    if (tableMode !== 'catalog') continue;
 
     if (cells.length !== HEADER.length) {
       throw new Error(`Malformed table row at line ${index + 1}`);
@@ -90,6 +116,10 @@ export function parseCatalog(markdown) {
   }
 
   return tools;
+}
+
+function isSeparatorRow(cells) {
+  return cells.length > 0 && cells.every((cell) => /^:?-+:?$/.test(cell));
 }
 
 function splitTableRow(line) {
