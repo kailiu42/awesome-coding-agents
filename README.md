@@ -156,7 +156,6 @@
 | 👀 | [Bhawna Skills](https://github.com/saketvishal/bhawna-skills) | decision-memory, architecture-guardrails, invariants, cli, local-first | Decision memory and architecture guardrails for AI coding agents. |
 | 👀 | [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) | memory, encrypted, mcp, rust | iCloud for agents. An encrypted, permissioned knowledge layer for humans and agents. |
 | 👀 | [Archcore](https://github.com/archcore-ai/archcore) | context-engineering, spec-driven, mcp, git-native | Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git. |
-| 👀 | [GrievousGreps](https://github.com/yungSNAT/GrievousGreps) | code-graph, callers, mcp, tree-sitter | A code graph for coding agents, with caller recall measured on public repositories. |
 
 ## Token Savers
 
