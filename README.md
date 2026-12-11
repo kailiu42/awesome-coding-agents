@@ -155,6 +155,7 @@
 | 👀 | [deja-vu](https://github.com/vshulcz/deja-vu) | memory, session-search, mcp, handoff, local-first | Shared local memory, session history search, cross-agent handoff, and uncommitted code recovery across 43 coding agents — Claude Code, Codex, Cursor, OpenCode, Gemini CLI, OpenClaw & more (CLI & MCP). One Go binary, zero LLM calls. |
 | 👀 | [AI Badger](https://github.com/PVRLabs/aibadger) | local-first, context, code-review, handoff | AI Badger - Local-first tool that extracts focused repo context for any AI chat (Claude, ChatGPT, Grok, etc.) without wasting tokens on irrelevant files. |
 | 👀 | [kgai](https://github.com/kgaidev/kgai) | memory, decisions, local-first, s3-sync | Shared memory for AI dev teams — an immutable knowledge graph of the decisions behind your code, auto-captured by your agent and synced without merge conflicts. |
+| 👀 | [cocomem](https://github.com/cocoindex-io/cocomem) | session-history, sqlite-fts5, local-first, mcp, cli | Log is the memory. Give your agent the tool to search memory, cheap, fast and reliable. |
 
 ## Token Savers
 
