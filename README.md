@@ -118,6 +118,7 @@
 | 👀 | [Molt Code](https://github.com/moltcode/moltcode) | desktop, shared-threads, own-computers, headless-runner, commercial | Molt Code: tag Claude Code, Codex and other coding agents in threads; they run on your own computers. macOS and Linux desktop, headless runner, iPhone and iPad. |
 | 👀 | [Taskdesk](https://github.com/taskdeskdev/taskdesk) | background, self-hosted, multi-harness, mobile, inbox | Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps. |
 | 👀 | [Mobile SSH](https://github.com/mobile-ssh/mobile-ssh.github.io) | remote-ssh, mobile, tmux, sftp, agent-chat | Mobile SSH for Android and iOS: SSH, SFTP, VNC and session managers. Android adds coding-agent Chat, optional voice, prompt schedules and cloud VPN setup. |
+| 👀 | [Alcuin](https://github.com/yungSNAT/Alcuin) | code-review, chatgpt, mcp, rust | Lets your coding agents use ChatGPT as a code reviewer via a Rust CLI or MCP server, keeping each answer as a durable session. |
 
 ## Agent Instructions
 
@@ -136,6 +137,8 @@
 | 👀 | [obey](https://github.com/B0yko/obey) | agents-md, rule-checks, probes, hooks | Find out which rules in your AGENTS.md your coding agent actually follows |
 | 👀 | [norma](https://github.com/jcarlosrodicio/norma) | verification-gate, git-hooks, skills, posix-sh | One task loop, one verification gate, one skill library for every coding agent - enforced by git. POSIX sh, no dependencies. |
 | 👀 | [check-docs](https://github.com/ipaulsmith/check-docs) | agents-md, claude-md, pre-commit, stale-paths | A small sh pre-commit check that stops a commit when CLAUDE.md, AGENTS.md or the files they @import name a path that no longer exists or a name you deleted |
+| 👀 | [Puritanical](https://github.com/yungSNAT/Puritanical) | skill, yagni, minimal-diffs, verification | No accretions. The smallest correct change, verified. |
+| 👀 | [Laconic](https://github.com/yungSNAT/Laconic) | prose-linter, writing-skill, australian-english | An Australian English prose linter and writing skill for AI agents. |
 
 ## Knowledge & Context
 
@@ -173,6 +176,7 @@
 | 👀 | [tokenreceipt](https://github.com/henrikdukefoss/tokenreceipt) | usage, cost, local-first, receipt | A till receipt for your AI agent token usage at API list prices. Claude Code, Codex, OpenCode, Gemini CLI, Cline, Roo, Kilo, Pi, Hermes. Local only. |
 | 👀 | [usage-float](https://github.com/akiiwa-games/usage-float) | quota-windows, multi-account, hud, windows | Borderless Windows HUD & CLI quota monitor for Claude Code, ChatGPT Codex, Grok, Google Antigravity (agy), Magpie & LiteLLM. Tracks multi-account 5h/7d rate-limit windows, redeems Claude/Codex limit-reset credits, and doubles as an mpv live wallpaper. |
 | 👀 | [lake-meter](https://github.com/getlake/lake-meter) | cost-cap, run-budget, claude-code, hooks, mcp | The cost layer of Lake: per-step model picks and a run cap that stops and asks. Now part of Lake: getlake.dev |
+| 👀 | [BigSister](https://github.com/yungSNAT/BigSister) | token-usage, transcripts, local, rust | Find where your coding agent's tokens go, from its own transcripts. |
 
 ---
 
