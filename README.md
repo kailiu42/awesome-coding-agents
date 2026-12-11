@@ -121,6 +121,7 @@
 | 👀 | [Alcuin](https://github.com/yungSNAT/Alcuin) | code-review, chatgpt, mcp, rust | Lets your coding agents use ChatGPT as a code reviewer via a Rust CLI or MCP server, keeping each answer as a durable session. |
 | 👀 | [OneTag](https://github.com/fengyiqicoder/onetag) | telegram, discord, slack, chat-bridge, self-hosted | Connect your AI session to any chat. Add a bot to Telegram, Discord or Slack and your running Claude Code session answers when people ask. No @ needed. |
 | 👀 | [ProPR](https://github.com/integry/propr) | orchestration, docker, git-workflows | Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops. |
+| 👀 | [Autocode](https://github.com/myurasov/Autocode) | opencode, scheduled-wakes, cost-caps, approval-inbox, self-hosted | Autonomy for OpenCode Agents |
 
 ## Agent Instructions
 
