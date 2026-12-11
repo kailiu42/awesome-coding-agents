@@ -123,6 +123,7 @@
 | 👀 | [ProPR](https://github.com/integry/propr) | orchestration, docker, git-workflows | Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops. |
 | 👀 | [Autocode](https://github.com/myurasov/Autocode) | opencode, scheduled-wakes, cost-caps, approval-inbox, self-hosted | Autonomy for OpenCode Agents |
 | 👀 | [SI](https://github.com/DevCrazyCube/super-intelligence) | desktop, tmux, supervisor-agent, linux, android | SI: one window for all your coding agents (Claude Code, Codex, Gemini CLI), and one agent that keeps an eye on the rest. Linux, Electron, tmux. |
+| 👀 | [Qeepl](https://github.com/halinskiy/qeepl) | macos, canvas, multi-agent, task-boards | An infinite canvas for terminals and notes on your Mac. Run many Claude Code and Codex agents side by side. |
 
 ## Agent Instructions
 
