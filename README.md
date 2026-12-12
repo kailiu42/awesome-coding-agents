@@ -123,6 +123,7 @@
 | 👀 | [ProPR](https://github.com/integry/propr) | orchestration, docker, git-workflows | Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops. |
 | 👀 | [Autocode](https://github.com/myurasov/Autocode) | opencode, scheduled-wakes, cost-caps, approval-inbox, self-hosted | Autonomy for OpenCode Agents |
 | 👀 | [SI](https://github.com/DevCrazyCube/super-intelligence) | desktop, tmux, supervisor-agent, linux, android | SI: one window for all your coding agents (Claude Code, Codex, Gemini CLI), and one agent that keeps an eye on the rest. Linux, Electron, tmux. |
+| 👀 | [Rush](https://github.com/phnx-labs/rush-mcp) | cloud, handoff, mcp, pull-requests | Rush plugin for Claude Code, Codex, Cursor and Gemini CLI: hand a task to a cloud agent that returns a PR, report or files. Hosted MCP server, OAuth sign-in. |
 
 ## Agent Instructions
 
