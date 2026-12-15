@@ -166,6 +166,7 @@
 | 👀 | [kgai](https://github.com/kgaidev/kgai) | memory, decisions, local-first, s3-sync | Shared memory for AI dev teams — an immutable knowledge graph of the decisions behind your code, auto-captured by your agent and synced without merge conflicts. |
 | 👀 | [cocomem](https://github.com/cocoindex-io/cocomem) | session-history, sqlite-fts5, local-first, mcp, cli | Log is the memory. Give your agent the tool to search memory, cheap, fast and reliable. |
 | 👀 | [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) | code-search, tree-sitter, embeddings, incremental-indexing, mcp, agent-skills | A super light-weight embedded code search engine CLI (AST based) that just works - improves speed and efficiency for coding agent. |
+| 👀 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | memory, code-linked, code-index, doc-search, mcp, self-hosted | The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes. |
 
 ## Token Savers
 
