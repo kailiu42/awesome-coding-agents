@@ -35,6 +35,7 @@
 | 👀 | [Vesper](https://github.com/Kernel-Hunter/vesper) | desktop-app, undo, diff-review, mcp, ollama | All-in-one AI coding agent for your terminal and desktop. Plans, edits, checks its work, undoes, reviews diffs. MCP, skills, 17 providers or offline with Ollama. |
 | 👀 | [Reformed Agent](https://github.com/yungSNAT/reformed-agent) | rust, hermes, single-binary, chat-platforms | Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js. |
 | 👀 | [Open Max](https://github.com/Max17190/open-max) | rust, tui, prompt-caching, self-extensible | Rust coding agent harness for the terminal. Minimal, extremely fast, token-efficient and self-extensible. Works with any model. |
+| 👀 | [Nexus Code](https://github.com/mikeholownych/nexus-code) | local-models, worktrees, diff-review | Local AI coding agent CLI & Rust TUI for Ollama, vLLM, and cloud LLMs. |
 
 ## CLI Agent Helpers
 
@@ -121,8 +122,10 @@
 | 👀 | [Alcuin](https://github.com/yungSNAT/Alcuin) | code-review, chatgpt, mcp, rust | Lets your coding agents use ChatGPT as a code reviewer via a Rust CLI or MCP server, keeping each answer as a durable session. |
 | 👀 | [OneTag](https://github.com/fengyiqicoder/onetag) | telegram, discord, slack, chat-bridge, self-hosted | Connect your AI session to any chat. Add a bot to Telegram, Discord or Slack and your running Claude Code session answers when people ask. No @ needed. |
 | 👀 | [ProPR](https://github.com/integry/propr) | orchestration, docker, git-workflows | Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops. |
-| 👀 | [Autocode](https://github.com/myurasov/Autocode) | opencode, scheduled-wakes, cost-caps, approval-inbox, self-hosted | Autonomy for OpenCode Agents |
+| 👀 | [Autocode](https://github.com/myurasov/Autocode) | opencode, scheduled-wakes, cost-caps, approval-inbox, self-hosted | Autonomy Support Framework for OpenCode |
 | 👀 | [SI](https://github.com/DevCrazyCube/super-intelligence) | desktop, tmux, supervisor-agent, linux, android | SI: one window for all your coding agents (Claude Code, Codex, Gemini CLI), and one agent that keeps an eye on the rest. Linux, Electron, tmux. |
+| 👀 | [PzzaCode](https://github.com/pzzaworks/pzza-code) | tmux, git-worktrees, multi-agent, remote-ssh, desktop | Every terminal, every agent, one grid. Open source grid terminal manager for agentic coding. |
+| 👀 | [Qeepl](https://github.com/halinskiy/qeepl) | macos, canvas, multi-agent, task-boards | An infinite canvas for terminals and notes on your Mac. Run many Claude Code and Codex agents side by side. |
 | 👀 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | multi-agent, mcp, coordination, rooms, desktop | AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes. |
 
 ## Agent Instructions
@@ -144,6 +147,7 @@
 | 👀 | [check-docs](https://github.com/ipaulsmith/check-docs) | agents-md, claude-md, pre-commit, stale-paths | A small sh pre-commit check that stops a commit when CLAUDE.md, AGENTS.md or the files they @import name a path that no longer exists or a name you deleted |
 | 👀 | [Puritanical](https://github.com/yungSNAT/Puritanical) | skill, yagni, minimal-diffs, verification | No accretions. The smallest correct change, verified. |
 | 👀 | [Laconic](https://github.com/yungSNAT/Laconic) | prose-linter, writing-skill, australian-english | An Australian English prose linter and writing skill for AI agents. |
+| 👀 | [LintLang](https://github.com/hermes-labs-ai/lintlang) | agents-md, claude-md, skill-md, mcp-tool-definitions, static-analysis | Linter for AI agent instructions, system prompts and MCP tool definitions. Scans AGENTS.md, CLAUDE.md and SKILL.md. Flags unbounded retries, vague tool descriptions and schema gaps. Deterministic static analysis runs locally or in CI without a model. |
 
 ## Knowledge & Context
 
