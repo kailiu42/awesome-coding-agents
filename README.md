@@ -126,6 +126,7 @@
 | 👀 | [SI](https://github.com/DevCrazyCube/super-intelligence) | desktop, tmux, supervisor-agent, linux, android | SI: one window for all your coding agents (Claude Code, Codex, Gemini CLI), and one agent that keeps an eye on the rest. Linux, Electron, tmux. |
 | 👀 | [PzzaCode](https://github.com/pzzaworks/pzza-code) | tmux, git-worktrees, multi-agent, remote-ssh, desktop | Every terminal, every agent, one grid. Open source grid terminal manager for agentic coding. |
 | 👀 | [Qeepl](https://github.com/halinskiy/qeepl) | macos, canvas, multi-agent, task-boards | An infinite canvas for terminals and notes on your Mac. Run many Claude Code and Codex agents side by side. |
+| 👀 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | multi-agent, mcp, coordination, rooms, desktop | AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes. |
 
 ## Agent Instructions
 
