@@ -36,6 +36,7 @@
 | 👀 | [Reformed Agent](https://github.com/yungSNAT/reformed-agent) | rust, hermes, single-binary, chat-platforms | Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js. |
 | 👀 | [Open Max](https://github.com/Max17190/open-max) | rust, tui, prompt-caching, self-extensible | Rust coding agent harness for the terminal. Minimal, extremely fast, token-efficient and self-extensible. Works with any model. |
 | 👀 | [Nexus Code](https://github.com/mikeholownych/nexus-code) | local-models, worktrees, diff-review | Local AI coding agent CLI & Rust TUI for Ollama, vLLM, and cloud LLMs. |
+| 👀 | [Ruvo](https://github.com/nri99/ruvo) | local-models, llama-cpp, self-check, permission-modes | Ruvo: your private AI employee. AI agents that run on your own PC (llama.cpp): code, browser, files and errands, with safety gates and regression-gated releases |
 
 ## CLI Agent Helpers
 
