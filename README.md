@@ -129,6 +129,7 @@
 | 👀 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | multi-agent, mcp, coordination, rooms, desktop | AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes. |
 | 👀 | [Rush](https://github.com/phnx-labs/rush-mcp) | cloud, hosted, commercial, handoff, mcp, pull-requests | Rush plugin for Claude Code, Codex, Cursor and Gemini CLI: hand a task to a cloud agent that returns a PR, report or files. Hosted MCP server, OAuth sign-in. |
 | 👀 | [gripui](https://github.com/DO-SAY-GO/gripui) | browser, cdp, mcp, human-handoff, commercial | Local CLI and MCP server for coding-agent browser automation over Chrome and Firefox (CDP/BiDi), with human handoff and remote BrowserBox support. |
+| 👀 | [AndCode](https://github.com/yuga-hashimoto/and-code) | android, mobile, multi-harness, local-first, tailscale | Open-source (AGPL-3.0) native Android client for OpenCode, Claude Code, OpenAI Codex, and Google Antigravity — runs on-device in a bundled Linux sandbox or connects to remote servers, with mid-session agent handoff and custom/local LLM endpoints. |
 
 ## Agent Instructions
 
