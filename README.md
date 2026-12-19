@@ -129,6 +129,7 @@
 | 👀 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | multi-agent, mcp, coordination, rooms, desktop | AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes. |
 | 👀 | [Rush](https://github.com/phnx-labs/rush-mcp) | cloud, hosted, commercial, handoff, mcp, pull-requests | Rush plugin for Claude Code, Codex, Cursor and Gemini CLI: hand a task to a cloud agent that returns a PR, report or files. Hosted MCP server, OAuth sign-in. |
 | 👀 | [gripui](https://github.com/DO-SAY-GO/gripui) | browser, cdp, mcp, human-handoff, commercial | Local CLI and MCP server for coding-agent browser automation over Chrome and Firefox (CDP/BiDi), with human handoff and remote BrowserBox support. |
+| 👀 | [boxfork](https://github.com/mvplab-ai/boxfork) | sandbox, gvisor, self-hosted, mcp, gpu | The open-source AI sandbox for agents: CPU and GPU sandboxes that you can snapshot and fork, on your own machine. A self-hosted alternative to E2B, Modal and Daytona. |
 
 ## Agent Instructions
 
