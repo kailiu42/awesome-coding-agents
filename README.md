@@ -168,6 +168,7 @@
 | 👀 | [cocomem](https://github.com/cocoindex-io/cocomem) | session-history, sqlite-fts5, local-first, mcp, cli | Log is the memory. Give your agent the tool to search memory, cheap, fast and reliable. |
 | 👀 | [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) | code-search, tree-sitter, embeddings, incremental-indexing, mcp, agent-skills | A super light-weight embedded code search engine CLI (AST based) that just works - improves speed and efficiency for coding agent. |
 | 👀 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | memory, code-linked, code-index, doc-search, mcp, self-hosted | The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes. |
+| 👀 | [Keenable CLI](https://github.com/keenableai/keenable-cli) | web-search, page-fetch, mcp, agent-skills, hosted, commercial | Keenable CLI — authenticate, manage API keys, configure MCP, and search the web |
 
 ## Token Savers
 
