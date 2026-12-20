@@ -131,6 +131,7 @@
 | 👀 | [gripui](https://github.com/DO-SAY-GO/gripui) | browser, cdp, mcp, human-handoff, commercial | Local CLI and MCP server for coding-agent browser automation over Chrome and Firefox (CDP/BiDi), with human handoff and remote BrowserBox support. |
 | 👀 | [boxfork](https://github.com/mvplab-ai/boxfork) | sandbox, gvisor, self-hosted, mcp, gpu | The open-source AI sandbox for agents: CPU and GPU sandboxes that you can snapshot and fork, on your own machine. A self-hosted alternative to E2B, Modal and Daytona. |
 | 👀 | [Cleat](https://github.com/cleatdev/cleat) | docker, sandbox, claude-code, per-project-box, permissions-off | Claude Code with permissions off, in one Docker box per project. Install anything, leave it running overnight, keep your machine clean and your keys out of reach. One command, MIT. |
+| 👀 | [Drishya](https://github.com/drishya-dev/drishya) | live-view, replay, diffs, local | See your agent work. Review the code beside it. A local app for Claude Code, Codex and Antigravity sessions, with files, diffs, pull requests and the Git graph. |
 
 ## Agent Instructions
 
