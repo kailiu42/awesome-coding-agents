@@ -186,6 +186,7 @@
 | 🧪 | [ponytail](https://github.com/DietrichGebert/ponytail) | token-saving, agent-skills, minimalism | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
 | 👀 | [agent-scripts](https://github.com/ejboy/agent-scripts) | token-saving, build-output, local-first | Token-efficient, local-first CLI tools for coding agents - compact Maven, npm/Node, and Go test output plus reusable development helpers. |
 | 👀 | [lean-agent-tools](https://github.com/SirGrokkius/lean-agent-tools) | token-saving, log-compaction, stdlib-only, cli | Stdlib-only tools that cut AI agent token and compute use |
+| 👀 | [FewerOC](https://github.com/DanielStrandt/FewerOC) | token-saving, opencode, context-compaction, plugin, freeware | Token-economy plugin for OpenCode |
 
 ## Subscription Management
 
