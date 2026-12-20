@@ -117,7 +117,7 @@
 | 👀 | [Muxflow](https://github.com/gal064/muxflow) | tmux, remote-ssh, desktop, android, notifications | Remote-first tmux IDE for coding agents. Agent notifications on desk and phone, voice replies, screenshot paste over SSH, multi-host, ports, files, and Git. |
 | 👀 | [Kombinat](https://github.com/Danilqa/kombinat) | cron, webhooks, routines-in-git, self-hosted, dashboard | 🏭 Run background AI agents on a schedule or webhook, from markdown files in your repo. On any machine and the subscription you already pay for. |
 | 👀 | [Molt Code](https://github.com/moltcode/moltcode) | desktop, shared-threads, own-computers, headless-runner, commercial | Molt Code: tag Claude Code, Codex and other coding agents in threads; they run on your own computers. macOS and Linux desktop, headless runner, iPhone and iPad. |
-| 👀 | [Taskdesk](https://github.com/taskdeskdev/taskdesk) | background, self-hosted, multi-harness, mobile, inbox | Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps. |
+| 👀 | [Dreamshift](https://github.com/dreamshiftdev/dreamshift) | background, self-hosted, multi-harness, mobile, inbox | Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps. |
 | 👀 | [Mobile SSH](https://github.com/mobile-ssh/mobile-ssh.github.io) | remote-ssh, mobile, tmux, sftp, agent-chat | Mobile SSH for Android and iOS: SSH, SFTP, VNC and session managers. Android adds coding-agent Chat, optional voice, prompt schedules and cloud VPN setup. |
 | 👀 | [Alcuin](https://github.com/yungSNAT/Alcuin) | code-review, chatgpt, mcp, rust | Lets your coding agents use ChatGPT as a code reviewer via a Rust CLI or MCP server, keeping each answer as a durable session. |
 | 👀 | [OneTag](https://github.com/fengyiqicoder/onetag) | telegram, discord, slack, chat-bridge, self-hosted | Connect your AI session to any chat. Add a bot to Telegram, Discord or Slack and your running Claude Code session answers when people ask. No @ needed. |
@@ -129,6 +129,9 @@
 | 👀 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | multi-agent, mcp, coordination, rooms, desktop | AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes. |
 | 👀 | [Rush](https://github.com/phnx-labs/rush-mcp) | cloud, hosted, commercial, handoff, mcp, pull-requests | Rush plugin for Claude Code, Codex, Cursor and Gemini CLI: hand a task to a cloud agent that returns a PR, report or files. Hosted MCP server, OAuth sign-in. |
 | 👀 | [gripui](https://github.com/DO-SAY-GO/gripui) | browser, cdp, mcp, human-handoff, commercial | Local CLI and MCP server for coding-agent browser automation over Chrome and Firefox (CDP/BiDi), with human handoff and remote BrowserBox support. |
+| 👀 | [boxfork](https://github.com/mvplab-ai/boxfork) | sandbox, gvisor, self-hosted, mcp, gpu | The open-source AI sandbox for agents: CPU and GPU sandboxes that you can snapshot and fork, on your own machine. A self-hosted alternative to E2B, Modal and Daytona. |
+| 👀 | [Cleat](https://github.com/cleatdev/cleat) | docker, sandbox, claude-code, per-project-box, permissions-off | Claude Code with permissions off, in one Docker box per project. Install anything, leave it running overnight, keep your machine clean and your keys out of reach. One command, MIT. |
+| 👀 | [Drishya](https://github.com/drishya-dev/drishya) | live-view, replay, diffs, local | See your agent work. Review the code beside it. A local app for Claude Code, Codex and Antigravity sessions, with files, diffs, pull requests and the Git graph. |
 | 👀 | [aops](https://github.com/kapilnchauhan77/aops) | multi-account, failover, checkpoints, cost-tracking | Route coding tasks across multiple Codex and Claude Code accounts. aops picks an available login, switches providers on failure, and tracks reported costs. A different CLI can review the result. |
 
 ## Agent Instructions
@@ -169,6 +172,7 @@
 | 👀 | [cocomem](https://github.com/cocoindex-io/cocomem) | session-history, sqlite-fts5, local-first, mcp, cli | Log is the memory. Give your agent the tool to search memory, cheap, fast and reliable. |
 | 👀 | [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) | code-search, tree-sitter, embeddings, incremental-indexing, mcp, agent-skills | A super light-weight embedded code search engine CLI (AST based) that just works - improves speed and efficiency for coding agent. |
 | 👀 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | memory, code-linked, code-index, doc-search, mcp, self-hosted | The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes. |
+| 👀 | [Keenable CLI](https://github.com/keenableai/keenable-cli) | web-search, page-fetch, mcp, agent-skills, hosted, commercial | Keenable CLI — authenticate, manage API keys, configure MCP, and search the web |
 
 ## Token Savers
 
