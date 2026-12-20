@@ -129,6 +129,7 @@
 | 👀 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | multi-agent, mcp, coordination, rooms, desktop | AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes. |
 | 👀 | [Rush](https://github.com/phnx-labs/rush-mcp) | cloud, hosted, commercial, handoff, mcp, pull-requests | Rush plugin for Claude Code, Codex, Cursor and Gemini CLI: hand a task to a cloud agent that returns a PR, report or files. Hosted MCP server, OAuth sign-in. |
 | 👀 | [gripui](https://github.com/DO-SAY-GO/gripui) | browser, cdp, mcp, human-handoff, commercial | Local CLI and MCP server for coding-agent browser automation over Chrome and Firefox (CDP/BiDi), with human handoff and remote BrowserBox support. |
+| 👀 | [Piⁿ](https://github.com/zhexusun10/Pi-n) | pi, prompt-trimming, desktop, git-workflows | Powered by Pi. A local-first desktop coding workbench with low harness tax. In our first-turn “Hi” test on GPT-6 Luna (max), Piⁿ Direct used 1.17k context tokens vs. 18k in Codex. Native GUI, bundled extensions and deterministic multi-agent orchestration. |
 
 ## Agent Instructions
 
