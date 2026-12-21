@@ -137,6 +137,7 @@
 | 👀 | [aops](https://github.com/kapilnchauhan77/aops) | multi-account, failover, checkpoints, cost-tracking | Route coding tasks across multiple Codex and Claude Code accounts. aops picks an available login, switches providers on failure, and tracks reported costs. A different CLI can review the result. |
 | 👀 | [pi-n](https://github.com/zhexusun10/pi-n) | pi, prompt-trimming, desktop, git-workflows | Powered by Pi. A local-first desktop coding workbench with low harness tax. In our first-turn “Hi” test on GPT-6 Luna (max), pi-n Direct used 1.17k context tokens vs. 18k in Codex. Native GUI, bundled extensions and deterministic multi-agent orchestration. |
 | 👀 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | opencode, rust, desktop, mobile, git-worktrees, remote-control | The Native Rust OpenCode Client for Developers |
+| 👀 | [Anur](https://github.com/HeyAnurAI/Anur) | mind-map, markdown, desktop, decisions, multi-agent | A mind map you think on and get work done on with your own coding agent. Plain Markdown files, your agent, nothing locked in. |
 
 ## Agent Instructions
 
