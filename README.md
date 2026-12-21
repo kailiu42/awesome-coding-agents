@@ -140,6 +140,7 @@
 | 👀 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | opencode, rust, desktop, mobile, git-worktrees, remote-control | The Native Rust OpenCode Client for Developers |
 | 👀 | [A7s Builder](https://github.com/A7s-AI/a7s-builder) | full-stack, cloudflare-workers, tanstack-start, start-md, mit | Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT) |
 | 👀 | [Anur](https://github.com/HeyAnurAI/Anur) | mind-map, markdown, desktop, decisions, multi-agent | A mind map you think on and get work done on with your own coding agent. Plain Markdown files, your agent, nothing locked in. |
+| 👀 | [PaceHelm](https://github.com/vincent-lxc/pacehelm) | kv-cache, model-routing, lifecycle-harness, eval, typescript | Cache-safe session lifecycle control plane & adaptive compute harness for stateful AI agents |
 
 ## Agent Instructions
 
