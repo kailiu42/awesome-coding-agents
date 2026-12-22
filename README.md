@@ -144,6 +144,9 @@
 | 👀 | [HachiNeo](https://github.com/chenshi723/hachineo) | android, antigravity, gemini, native, local-first | Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry. |
 | 👀 | [AndCode](https://github.com/yuga-hashimoto/and-code) | android, mobile, multi-harness, local-first, tailscale | Native Android GUI for running AI coding agents locally on-device. No terminal or PC required. |
 | 👀 | [PaceHelm](https://github.com/vincent-lxc/pacehelm) | kv-cache, model-routing, lifecycle-harness, eval, typescript | Cache-safe session lifecycle control plane & adaptive compute harness for stateful AI agents |
+| 👀 | [Trodden](https://github.com/pzzaworks/trodden) | session-logs, wrong-guesses, agents-md, hooks, rust | Finds the files coding agents wrongly expect in a codebase, and puts up signs to the real ones |
+| 👀 | [Byheart](https://github.com/pzzaworks/byheart) | hallucinated-imports, session-logs, verification, hooks, rust | Tells code an agent looked up from code it wrote from memory, and checks the memory |
+| 👀 | [Unsaid](https://github.com/pzzaworks/unsaid) | prompt-gaps, multi-agent, decisions, plan, rust | Gives one prompt to several coding agents and finds the decisions it left open |
 
 ## Agent Instructions
 
