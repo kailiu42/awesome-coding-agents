@@ -140,6 +140,9 @@
 | 👀 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | opencode, rust, desktop, mobile, git-worktrees, remote-control | The Native Rust OpenCode Client for Developers |
 | 👀 | [A7s Builder](https://github.com/A7s-AI/a7s-builder) | full-stack, cloudflare-workers, tanstack-start, start-md, mit | Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT) |
 | 👀 | [Anur](https://github.com/HeyAnurAI/Anur) | mind-map, markdown, desktop, decisions, multi-agent | A mind map you think on and get work done on with your own coding agent. Plain Markdown files, your agent, nothing locked in. |
+| 👀 | [Codnexture](https://github.com/chenshi723/codnexture) | android, codex, native, local-first, termux | Native Android 8.0+ arm64 non-root local AI coding workstation powered by official Codex (codex-app-server) & Termux toolchain. Free closed beta. |
+| 👀 | [HachiNeo](https://github.com/chenshi723/hachineo) | android, antigravity, gemini, native, local-first | Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry. |
+| 👀 | [AndCode](https://github.com/yuga-hashimoto/and-code) | android, mobile, multi-harness, local-first, tailscale | Native Android GUI for running AI coding agents locally on-device. No terminal or PC required. |
 | 👀 | [PaceHelm](https://github.com/vincent-lxc/pacehelm) | kv-cache, model-routing, lifecycle-harness, eval, typescript | Cache-safe session lifecycle control plane & adaptive compute harness for stateful AI agents |
 
 ## Agent Instructions
@@ -191,6 +194,7 @@
 | 👀 | [agent-scripts](https://github.com/ejboy/agent-scripts) | token-saving, build-output, local-first | Token-efficient, local-first CLI tools for coding agents - compact Maven, npm/Node, and Go test output plus reusable development helpers. |
 | 👀 | [lean-agent-tools](https://github.com/SirGrokkius/lean-agent-tools) | token-saving, log-compaction, stdlib-only, cli | Stdlib-only tools that cut AI agent token and compute use |
 | 👀 | [FewerOC](https://github.com/DanielStrandt/FewerOC) | token-saving, opencode, context-compaction, plugin, freeware | Token-economy plugin for OpenCode |
+| 👀 | [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver) | token-saving, prompt-compression, rust, local-first | Make your Claude usage limit last longer — compress prompts, estimate tokens, summarize long chats. Rust CLI, zero dependencies. |
 
 ## Subscription Management
 
