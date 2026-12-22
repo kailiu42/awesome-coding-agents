@@ -83,6 +83,7 @@
 | 👀 | [Ordewell](https://github.com/ordewell/ordewell) | orchestration, plan-first, multi-harness, verification | Multi-agent task orchestration for coding agents. Turn one goal into an ordered plan of tasks — each with its own runner, model and mode — then execute and verify the results. |
 | 👀 | [oxi](https://github.com/maziluiosif/oxi) | desktop, local-models, acp, native | Native, local-first coding-agent desktop app in Rust (egui) — run any model: local GGUF, Ollama/LM Studio, SSH-tunneled runtimes, hosted APIs, or Claude Code / Cursor / Codex over ACP. No Electron, no cloud lock-in. |
 | 👀 | [rerun-bench](https://github.com/Abelo9996/rerun-bench) | evaluation, reruns, pass-k, cost-spread | Same task, run N times: how consistent and how expensive is your coding agent? A rerun benchmark for Claude Code, Codex and OpenCode. |
+| 👀 | [evalctl](https://github.com/evalctl/evalctl) | evaluation, workspace-scoring, artifact-replay, local-first | Local-first eval harness for agents that scores workspace effects, command logs, and artifacts, not just prompt text. |
 | 👀 | [snap-back](https://github.com/Abelo9996/snap-back) | undo, snapshots, shadow-git, hooks | Undo for any coding agent. Snapshots your project in a shadow git repo so one command rolls back what the agent did, without touching your own git history. |
 | 👀 | [agent-fence](https://github.com/Abelo9996/agent-fence) | permissions, policy, hooks, audit-log | One permission policy file for every coding agent: allow, ask or deny shell commands, file access and git operations, with an audit log. |
 | 👀 | [Lockpaw](https://github.com/sorkila/lockpaw) | macos, menubar, hooks, notifications | Covers your Mac's screen with a hotkey while agents keep running, lid closed too. The locked screen glows when Claude Code, Codex, Gemini CLI, Cursor, Copilot CLI or Aider needs you. Free, MIT. |
@@ -137,6 +138,10 @@
 | 👀 | [aops](https://github.com/kapilnchauhan77/aops) | multi-account, failover, checkpoints, cost-tracking | Route coding tasks across multiple Codex and Claude Code accounts. aops picks an available login, switches providers on failure, and tracks reported costs. A different CLI can review the result. |
 | 👀 | [pi-n](https://github.com/zhexusun10/pi-n) | pi, prompt-trimming, desktop, git-workflows | Powered by Pi. A local-first desktop coding workbench with low harness tax. In our first-turn “Hi” test on GPT-6 Luna (max), pi-n Direct used 1.17k context tokens vs. 18k in Codex. Native GUI, bundled extensions and deterministic multi-agent orchestration. |
 | 👀 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | opencode, rust, desktop, mobile, git-worktrees, remote-control | The Native Rust OpenCode Client for Developers |
+| 👀 | [A7s Builder](https://github.com/A7s-AI/a7s-builder) | full-stack, cloudflare-workers, tanstack-start, start-md, mit | Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT) |
+| 👀 | [Anur](https://github.com/HeyAnurAI/Anur) | mind-map, markdown, desktop, decisions, multi-agent | A mind map you think on and get work done on with your own coding agent. Plain Markdown files, your agent, nothing locked in. |
+| 👀 | [Codnexture](https://github.com/chenshi723/codnexture) | android, codex, native, local-first, termux | Native Android 8.0+ arm64 non-root local AI coding workstation powered by official Codex (codex-app-server) & Termux toolchain. Free closed beta. |
+| 👀 | [HachiNeo](https://github.com/chenshi723/hachineo) | android, antigravity, gemini, native, local-first | Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry. |
 | 👀 | [AndCode](https://github.com/yuga-hashimoto/and-code) | android, mobile, multi-harness, local-first, tailscale | Native Android GUI for running AI coding agents locally on-device. No terminal or PC required. |
 
 ## Agent Instructions
@@ -188,6 +193,7 @@
 | 👀 | [agent-scripts](https://github.com/ejboy/agent-scripts) | token-saving, build-output, local-first | Token-efficient, local-first CLI tools for coding agents - compact Maven, npm/Node, and Go test output plus reusable development helpers. |
 | 👀 | [lean-agent-tools](https://github.com/SirGrokkius/lean-agent-tools) | token-saving, log-compaction, stdlib-only, cli | Stdlib-only tools that cut AI agent token and compute use |
 | 👀 | [FewerOC](https://github.com/DanielStrandt/FewerOC) | token-saving, opencode, context-compaction, plugin, freeware | Token-economy plugin for OpenCode |
+| 👀 | [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver) | token-saving, prompt-compression, rust, local-first | Make your Claude usage limit last longer — compress prompts, estimate tokens, summarize long chats. Rust CLI, zero dependencies. |
 
 ## Subscription Management
 
