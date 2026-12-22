@@ -37,6 +37,7 @@
 | 👀 | [Open Max](https://github.com/Max17190/open-max) | rust, tui, prompt-caching, self-extensible | Rust coding agent harness for the terminal. Minimal, extremely fast, token-efficient and self-extensible. Works with any model. |
 | 👀 | [Nexus Code](https://github.com/mikeholownych/nexus-code) | local-models, worktrees, diff-review | Local AI coding agent CLI & Rust TUI for Ollama, vLLM, and cloud LLMs. |
 | 👀 | [Ruvo](https://github.com/nri99/ruvo) | local-models, llama-cpp, self-check, permission-modes | Local AI agents that check their own work: coding, browsing, files and errands on your own PC (llama.cpp), with safety gates and regression-gated releases. Includes ruvo-guard, a Claude Code plugin that asks before destructive shell commands. |
+| 👀 | [Elpis](https://github.com/MasihMoafi/Elpis) | context-ledger, token-costs, linux | An open-source AI coding agent harness for Linux built on OpenAI Codex. Run multi-agent workflows in the Electron desktop app or Rust terminal and choose which files and instructions each agent sees. |
 
 ## CLI Agent Helpers
 
