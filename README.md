@@ -210,6 +210,12 @@
 | 👀 | [lake-meter](https://github.com/getlake/lake-meter) | cost-cap, run-budget, claude-code, hooks, mcp | The cost layer of Lake: per-step model picks and a run cap that stops and asks. Now part of Lake: getlake.dev |
 | 👀 | [BigSister](https://github.com/yungSNAT/BigSister) | token-usage, transcripts, local, rust | Find where your coding agent's tokens go, from its own transcripts. |
 
+## Observability & Dashboards
+
+| Status | Tool | Tags | Description |
+|---|---|---|---|
+| 👀 | [Agent Garden](https://github.com/Xelson431/agent-garden) | local-first, observability, dashboard, pixel-art, read-only | A living pixel-art diorama for your coding agents — watch OpenCode, Claude Code & Codex work, nap and celebrate in a tiny pixel village. Local, read-only, one command. |
+
 ---
 
 ## Local commands
