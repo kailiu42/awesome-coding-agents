@@ -184,6 +184,7 @@
 | 👀 | [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) | code-search, tree-sitter, embeddings, incremental-indexing, mcp, agent-skills | A super light-weight embedded code search engine CLI (AST based) that just works - improves speed and efficiency for coding agent. |
 | 👀 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | memory, code-linked, code-index, doc-search, mcp, self-hosted | The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes. |
 | 👀 | [Keenable CLI](https://github.com/keenableai/keenable-cli) | web-search, page-fetch, mcp, agent-skills, hosted, commercial | Keenable CLI — authenticate, manage API keys, configure MCP, and search the web |
+| 👀 | [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) | memory, mcp, cloud, cross-agent, cli | Cloud memory shared across AI Agents such as Claude Code, Codex and Cursor, through a stdio MCP server, CLI and host adapters. |
 
 ## Token Savers
 
