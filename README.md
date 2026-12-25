@@ -165,6 +165,7 @@
 | 👀 | [Puritanical](https://github.com/yungSNAT/Puritanical) | skill, yagni, minimal-diffs, verification | No accretions. The smallest correct change, verified. |
 | 👀 | [Laconic](https://github.com/yungSNAT/Laconic) | prose-linter, writing-skill, australian-english | An Australian English prose linter and writing skill for AI agents. |
 | 👀 | [LintLang](https://github.com/hermes-labs-ai/lintlang) | agents-md, claude-md, skill-md, mcp-tool-definitions, static-analysis | Linter for AI agent instructions, system prompts and MCP tool definitions. Scans AGENTS.md, CLAUDE.md and SKILL.md. Flags unbounded retries, vague tool descriptions and schema gaps. Deterministic static analysis runs locally or in CI without a model. |
+| 👀 | [Agent Prompt Engineer](https://github.com/DattaDhebe/ape) | agents-md, claude-md, reversible-setup, cost-tracking | APE - Agent Prompt Engineer. Set up any coding agent once, ask for changes in plain language, and measure token cost per correct result. |
 
 ## Knowledge & Context
 
