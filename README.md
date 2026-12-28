@@ -144,6 +144,8 @@
 | 👀 | [HachiNeo](https://github.com/chenshi723/hachineo) | android, antigravity, gemini, native, local-first | Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry. |
 | 👀 | [AndCode](https://github.com/yuga-hashimoto/and-code) | android, mobile, multi-harness, local-first, tailscale | Native Android GUI for running AI coding agents locally on-device. No terminal or PC required. |
 | 👀 | [PaceHelm](https://github.com/vincent-lxc/pacehelm) | kv-cache, model-routing, lifecycle-harness, eval, typescript | Cache-safe session lifecycle control plane & adaptive compute harness for stateful AI agents |
+| 👀 | [Quark](https://github.com/anxkhn/quark) | rust, gpui, native, desktop, coding-agent | Coding agent with its own GPU-drawn window written in Rust on Zed's GPUI. Single 32 MB binary, seven tools, branchable threads, and an agent core under 1,400 lines. |
+| 👀 | [liteharness](https://github.com/anxkhn/liteharness) | python, orchestration, multi-agent, cli | Portable cross-CLI agent orchestration for Claude Code, Codex, Copilot, Pi, Kilo, and OpenCode with inter-agent messaging and a ConPTY daemon. |
 
 ## Agent Instructions
 
