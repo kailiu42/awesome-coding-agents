@@ -144,6 +144,8 @@
 | 👀 | [HachiNeo](https://github.com/chenshi723/hachineo) | android, antigravity, gemini, native, local-first | Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry. |
 | 👀 | [AndCode](https://github.com/yuga-hashimoto/and-code) | android, mobile, multi-harness, local-first, tailscale | Native Android GUI for running AI coding agents locally on-device. No terminal or PC required. |
 | 👀 | [PaceHelm](https://github.com/vincent-lxc/pacehelm) | kv-cache, model-routing, lifecycle-harness, eval, typescript | Cache-safe session lifecycle control plane & adaptive compute harness for stateful AI agents |
+| 👀 | [Alook](https://github.com/alookai/alook) | multi-agent, shared-channels, local-first, desktop, memory | Multi-Agent Collaboration for Team and Friends |
+| 👀 | [ccdeck](https://github.com/BarganConstantin/ccdeck) | session-monitoring, quota, cost-tracking, multi-account, dashboard | Local dashboard for Claude Code and Codex CLI: which Claude Code session needs input, every tool call and Claude Code subagent live, cost and quota, several Claude accounts. npx ccdeck or the desktop app. |
 | 👀 | [Coppice](https://github.com/fertile-org/coppice) | desktop, kanban, plan-approval, diff-review | Local desktop app for multi-agent coding with Claude Code, Codex, Cursor, and more. |
 
 ## Agent Instructions
@@ -166,6 +168,8 @@
 | 👀 | [Puritanical](https://github.com/yungSNAT/Puritanical) | skill, yagni, minimal-diffs, verification | No accretions. The smallest correct change, verified. |
 | 👀 | [Laconic](https://github.com/yungSNAT/Laconic) | prose-linter, writing-skill, australian-english | An Australian English prose linter and writing skill for AI agents. |
 | 👀 | [LintLang](https://github.com/hermes-labs-ai/lintlang) | agents-md, claude-md, skill-md, mcp-tool-definitions, static-analysis | Linter for AI agent instructions, system prompts and MCP tool definitions. Scans AGENTS.md, CLAUDE.md and SKILL.md. Flags unbounded retries, vague tool descriptions and schema gaps. Deterministic static analysis runs locally or in CI without a model. |
+| 👀 | [ctxtra](https://github.com/ctxtra/ctxtra) | instructions, skills, hooks, context-engineering | Session-aware, composable context for AI agents. |
+| 👀 | [Agent Prompt Engineer](https://github.com/DattaDhebe/ape) | agents-md, claude-md, reversible-setup, cost-tracking | APE - Agent Prompt Engineer. Set up any coding agent once, ask for changes in plain language, and measure token cost per correct result. |
 
 ## Knowledge & Context
 
@@ -194,7 +198,7 @@
 | 🧪 | [ponytail](https://github.com/DietrichGebert/ponytail) | token-saving, agent-skills, minimalism | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
 | 👀 | [agent-scripts](https://github.com/ejboy/agent-scripts) | token-saving, build-output, local-first | Token-efficient, local-first CLI tools for coding agents - compact Maven, npm/Node, and Go test output plus reusable development helpers. |
 | 👀 | [lean-agent-tools](https://github.com/SirGrokkius/lean-agent-tools) | token-saving, log-compaction, stdlib-only, cli | Stdlib-only tools that cut AI agent token and compute use |
-| 👀 | [FewerOC](https://github.com/DanielStrandt/FewerOC) | token-saving, opencode, context-compaction, plugin, freeware | Token-economy plugin for OpenCode |
+| 👀 | [FewerOC](https://github.com/RUBRIC2013/FewerOC) | token-saving, opencode, context-compaction, plugin, freeware | Token-economy plugin for OpenCode |
 | 👀 | [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver) | token-saving, prompt-compression, rust, local-first | Make your Claude usage limit last longer — compress prompts, estimate tokens, summarize long chats. Rust CLI, zero dependencies. |
 
 ## Subscription Management
