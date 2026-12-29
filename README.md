@@ -149,6 +149,7 @@
 | 👀 | [Coppice](https://github.com/fertile-org/coppice) | desktop, kanban, plan-approval, diff-review | Local desktop app for multi-agent coding with Claude Code, Codex, Cursor, and more. |
 | 👀 | [Telegram Pipeline Kit](https://github.com/fmyichi/telegram-pipeline-kit) | telegram, approval, remote-control, self-hosted | Give your AI coding agent jobs from your phone, and approve them on Telegram before anything runs. Free (MIT). |
 | 👀 | [.tandem](https://github.com/mburaksayici/.tandem) | multi-agent, desktop, approval-queue, acp | Desktop IDE for running many coding agents at once: Claude Code, Codex, Gemini CLI, OpenCode. |
+| 👀 | [Align](https://github.com/kevinflynn0503/align) | macos, git-worktrees, diff-review | Align is a macOS workbench for Claude Code, Codex and OpenCode. Run tasks in separate Git worktrees, review diffs and merge candidate commits on Apple Silicon. |
 
 ## Agent Instructions
 
