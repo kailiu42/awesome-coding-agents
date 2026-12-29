@@ -146,6 +146,7 @@
 | 👀 | [PaceHelm](https://github.com/vincent-lxc/pacehelm) | kv-cache, model-routing, lifecycle-harness, eval, typescript | Cache-safe session lifecycle control plane & adaptive compute harness for stateful AI agents |
 | 👀 | [Alook](https://github.com/alookai/alook) | multi-agent, shared-channels, local-first, desktop, memory | Multi-Agent Collaboration for Team and Friends |
 | 👀 | [ccdeck](https://github.com/BarganConstantin/ccdeck) | session-monitoring, quota, cost-tracking, multi-account, dashboard | Local dashboard for Claude Code and Codex CLI: which Claude Code session needs input, every tool call and Claude Code subagent live, cost and quota, several Claude accounts. npx ccdeck or the desktop app. |
+| 👀 | [Coppice](https://github.com/fertile-org/coppice) | desktop, kanban, plan-approval, diff-review | Local desktop app for multi-agent coding with Claude Code, Codex, Cursor, and more. |
 
 ## Agent Instructions
 
