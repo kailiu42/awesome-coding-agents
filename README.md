@@ -147,6 +147,7 @@
 | 👀 | [Alook](https://github.com/alookai/alook) | multi-agent, shared-channels, local-first, desktop, memory | Multi-Agent Collaboration for Team and Friends |
 | 👀 | [ccdeck](https://github.com/BarganConstantin/ccdeck) | session-monitoring, quota, cost-tracking, multi-account, dashboard | Local dashboard for Claude Code and Codex CLI: which Claude Code session needs input, every tool call and Claude Code subagent live, cost and quota, several Claude accounts. npx ccdeck or the desktop app. |
 | 👀 | [Coppice](https://github.com/fertile-org/coppice) | desktop, kanban, plan-approval, diff-review | Local desktop app for multi-agent coding with Claude Code, Codex, Cursor, and more. |
+| 👀 | [Telegram Pipeline Kit](https://github.com/fmyichi/telegram-pipeline-kit) | telegram, approval, remote-control, self-hosted | Give your AI coding agent jobs from your phone, and approve them on Telegram before anything runs. Free (MIT). |
 
 ## Agent Instructions
 
