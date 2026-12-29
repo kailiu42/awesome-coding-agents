@@ -144,6 +144,7 @@
 | 👀 | [HachiNeo](https://github.com/chenshi723/hachineo) | android, antigravity, gemini, native, local-first | Turn your Android phone into a local AI coding workstation: official Antigravity CLI (agy) + Gemini, Android 16+ Native Work Island, 329 no-root Linux tools, 144Hz pure-native UI, 10 langs, 0 telemetry. |
 | 👀 | [AndCode](https://github.com/yuga-hashimoto/and-code) | android, mobile, multi-harness, local-first, tailscale | Native Android GUI for running AI coding agents locally on-device. No terminal or PC required. |
 | 👀 | [PaceHelm](https://github.com/vincent-lxc/pacehelm) | kv-cache, model-routing, lifecycle-harness, eval, typescript | Cache-safe session lifecycle control plane & adaptive compute harness for stateful AI agents |
+| 👀 | [MartLLM](https://github.com/AL-Global-Org/martllm) | gateway, media-generation, mcp, hosted, commercial | MartLLM (formerly UberLLM): one OpenAI/Anthropic-compatible API for chat, image, video and music models. Setup, MCP config and the Claude Code installer. |
 
 ## Agent Instructions
 
@@ -203,7 +204,6 @@
 | 🧪 | [OpenUsage](https://github.com/robinebers/openusage) | subscriptions, usage, dashboard | Track all your AI coding subscriptions in one place |
 | 👀 | [ax](https://github.com/Necmttn/ax) | telemetry, dashboard, mcp, usage | Local-first observability and memory layer for AI coding-agent sessions |
 | 👀 | [Relay](https://github.com/ImBIOS/relay) | llm-proxy, provider-switch, usage, quota-rotation | Universal AI API proxy — hot-switch between GitHub Copilot, OpenAI, Anthropic, DeepSeek, Groq, Ollama, and 10+ providers from Claude Code, Codex CLI, Aider, or any coding agent without restarting. Auto-rotates accounts when quota exhausted, real-time usage tracking |
-| 👀 | [MartLLM](https://github.com/AL-Global-Org/martllm) | gateway, media-generation, cost-cap, mcp | Hosted OpenAI-compatible gateway for image, video, speech and music models with a per-call price ceiling quoted first |
 | 👀 | [Usage HUD](https://github.com/Thalia-Bloom/usage-hud) | macos, menubar, usage, confidence | Usage HUD: one macOS menu-bar meter for Codex, Claude, Gemini, Grok and local models, with a confidence label on every number |
 | 👀 | [nerf-watch](https://github.com/Abelo9996/nerf-watch) | session-logs, regressions, local-first | Find out when your coding agent quietly got worse or more expensive. Local-first checks on Claude Code and Codex session logs, no telemetry. |
 | 👀 | [tokenreceipt](https://github.com/henrikdukefoss/tokenreceipt) | usage, cost, local-first, receipt | A till receipt for your AI agent token usage at API list prices. Claude Code, Codex, OpenCode, Gemini CLI, Cline, Roo, Kilo, Pi, Hermes. Local only. |
