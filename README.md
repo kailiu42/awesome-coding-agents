@@ -196,6 +196,7 @@
 | 👀 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | memory, code-linked, code-index, doc-search, mcp, self-hosted | The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes. |
 | 👀 | [Keenable CLI](https://github.com/keenableai/keenable-cli) | web-search, page-fetch, mcp, agent-skills, hosted, commercial | Keenable CLI — authenticate, manage API keys, configure MCP, and search the web |
 | 👀 | [Remembrance](https://github.com/DreamArkInc/remembrance-skills) | reviewed-skills, memory, mcp, hosted | Open, reviewed skills + MCP for AI coding agents — verified, quality-gated memory that gets better instead of drifting. |
+| 👀 | [Strata Sample](https://github.com/Zerokool1986/Strata-sample) | markdown, knowledge-base, provenance, supersession | A knowledge system for AI coding agents in plain markdown that lives in the repo: what's proven, what's dead and what's next. Strata free sample: The Remember Core |
 
 ## Token Savers
 
