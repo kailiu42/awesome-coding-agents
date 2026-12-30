@@ -38,6 +38,7 @@
 | 👀 | [Nexus Code](https://github.com/mikeholownych/nexus-code) | local-models, worktrees, diff-review | Local AI coding agent CLI & Rust TUI for Ollama, vLLM, and cloud LLMs. |
 | 👀 | [Ruvo](https://github.com/nri99/ruvo) | local-models, llama-cpp, self-check, permission-modes | Local AI agents that check their own work: coding, browsing, files and errands on your own PC (llama.cpp), with safety gates and regression-gated releases. Includes ruvo-guard, a Claude Code plugin that asks before destructive shell commands. |
 | 👀 | [Elpis](https://github.com/MasihMoafi/Elpis) | context-ledger, token-costs, linux | An open-source coding agent workspace for Linux, built on OpenAI Codex. Choose context file by file, give each agent its own Git worktree, and trace a change from the workflow board to the chat that produced it. Desktop and terminal share one history. |
+| 👀 | [Nori CLI](https://github.com/tilework-tech/nori-cli) | rust, tui, acp, multi-provider | A simple CLI for working with any agent — Rust TUI built on Codex CLI and ACP for switching between Claude Code, Codex, Gemini CLI, and custom ACP agents. |
 
 ## CLI Agent Helpers
 
