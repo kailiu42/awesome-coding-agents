@@ -156,6 +156,7 @@
 | 👀 | [MartLLM](https://github.com/AL-Global-Org/martllm) | gateway, media-generation, mcp, hosted, commercial | MartLLM (formerly UberLLM): one OpenAI/Anthropic-compatible API for chat, image, video and music models. Setup, MCP config and the Claude Code installer. |
 | 👀 | [Trek](https://github.com/dokyit/Trek) | desktop, multi-agent, git-worktrees, acp, local-models | Trek ADE: a free, open-source desktop app that runs Claude Code, Codex, OpenCode, Cursor, Copilot and any ACP agent, plus API and local models, side by side from one inbox. macOS, Windows and Linux. Native Rust + GPUI. Every agent. One trail. |
 | 👀 | [agy-anti-drift](https://github.com/UnknownObject777/agy-anti-drift) | antigravity, watchdog, hooks, statusline, stdlib-only | Anti-silence & anti-drift watchdog plugin for Google Antigravity (AGY): graduated loop breakers, PreInvocation falsification nudges, EOF-retry statusLine, and A/B eval harness |
+| 👀 | [Slimsmith](https://github.com/will21133/slimsmith) | disk-space, transcripts, git-worktrees, desktop | Get disk space back from AI coding tools: shrinks old Claude Code and Codex chats without deleting them, finds leftover project copies (worktrees). For Mac and Windows. |
 
 ## Agent Instructions
 
