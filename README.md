@@ -39,6 +39,7 @@
 | 👀 | [Ruvo](https://github.com/nri99/ruvo) | local-models, llama-cpp, self-check, permission-modes | Local AI agents that check their own work: coding, browsing, files and errands on your own PC (llama.cpp), with safety gates and regression-gated releases. Includes ruvo-guard, a Claude Code plugin that asks before destructive shell commands. |
 | 👀 | [Elpis](https://github.com/MasihMoafi/Elpis) | context-ledger, token-costs, linux | An open-source coding agent workspace for Linux, built on OpenAI Codex. Choose context file by file, give each agent its own Git worktree, and trace a change from the workflow board to the chat that produced it. Desktop and terminal share one history. |
 | 👀 | [Nori CLI](https://github.com/tilework-tech/nori-cli) | rust, tui, acp, multi-provider | A simple CLI for working with any agent |
+| 👀 | [Forge Harness](https://github.com/andreglegg/forge) | local-models, approval-gates, verification, worktrees | Local-first coding agent CLI optimized for local and small language models. |
 
 ## CLI Agent Helpers
 
