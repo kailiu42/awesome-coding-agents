@@ -39,6 +39,7 @@
 | 👀 | [Ruvo](https://github.com/nri99/ruvo) | local-models, llama-cpp, self-check, permission-modes | Local AI agents that check their own work: coding, browsing, files and errands on your own PC (llama.cpp), with safety gates and regression-gated releases. Includes ruvo-guard, a Claude Code plugin that asks before destructive shell commands. |
 | 👀 | [Elpis](https://github.com/MasihMoafi/Elpis) | context-ledger, token-costs, linux | An open-source coding agent workspace for Linux, built on OpenAI Codex. Choose context file by file, give each agent its own Git worktree, and trace a change from the workflow board to the chat that produced it. Desktop and terminal share one history. |
 | 👀 | [Nori CLI](https://github.com/tilework-tech/nori-cli) | rust, tui, acp, multi-provider | A simple CLI for working with any agent |
+| 👀 | [Saetta AI Code](https://github.com/saettaai/saetta-ai-code) | terminal, vscode, acp, mcp, agents-md, undo | Coding agent for the terminal and VS Code that shows every change as a diff. Closed source; the repository holds the guide and the install page. |
 
 ## CLI Agent Helpers
 
